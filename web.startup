@@ -1,2 +1,10 @@
-ifconfig eth0 10.0.2.10/24 up
+ifconfig eth0 10.0.2.20/24 up
 route add default gw 10.0.2.1
+
+# Firewall local: so aceita HTTP vindo do reverse proxy (10.0.2.10)
+iptables -P INPUT DROP
+iptables -A INPUT -i lo -j ACCEPT
+iptables -A INPUT -m state --state ESTABLISHED,RELATED -j ACCEPT
+iptables -A INPUT -p tcp --dport 80 -s 10.0.2.10 -j ACCEPT
+
+nginx

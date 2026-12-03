@@ -1,0 +1,9 @@
+ifconfig eth0 10.0.1.20/24 up
+route add default gw 10.0.1.1
+
+# Corrige quebras de linha do Windows e ajusta permissoes do cache
+sed -i 's/\r$//' /etc/squid/squid.conf /etc/squid/dominios-bloqueados.txt
+mkdir -p /var/spool/squid /var/log/squid
+chown -R proxy:proxy /var/spool/squid /var/log/squid
+squid -z
+squid -f /etc/squid/squid.conf -N &

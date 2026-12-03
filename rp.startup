@@ -1,0 +1,7 @@
+ifconfig eth0 10.0.2.10/24 up
+route add default gw 10.0.2.1
+
+# Corrige quebra de linha e inicia
+sed -i 's/\r$//' /etc/nginx/conf.d/reverse-proxy.conf
+rm -f /etc/nginx/sites-enabled/default
+nginx

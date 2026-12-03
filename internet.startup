@@ -1,0 +1,8 @@
+ifconfig eth0 198.51.100.1/30 up
+route add -net 10.0.0.0 netmask 255.255.0.0 gw 198.51.100.2
+
+# Adiciona hosts e inicia o nginx
+echo "10.0.2.10 www.empresa.lab" >> /etc/hosts
+sed -i 's/\r$//' /etc/nginx/conf.d/site-externo.conf
+rm -f /etc/nginx/sites-enabled/default
+nginx

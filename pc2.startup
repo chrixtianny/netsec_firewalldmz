@@ -1,2 +1,6 @@
+# pc2:
 ifconfig eth0 10.0.1.11/24 up
 route add default gw 10.0.1.1
+echo "10.0.2.10 www.empresa.lab" >> /etc/hosts
+echo 'export http_proxy=http://10.0.1.20:3128' >> /root/.bashrc
+echo 'export https_proxy=http://10.0.1.20:3128' >> /root/.bashrc
