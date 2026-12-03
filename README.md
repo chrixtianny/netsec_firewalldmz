@@ -1,4 +1,4 @@
-# Firewall + DMZ: Segurança de Perímetro e Defense in Depth (Tasks - 1 e 2 em sequiencia)
+# Firewall + DMZ: Segurança de Perímetro e Defense in Depth (Tasks - 1 e 2 em sequência)
 
 **Disciplina:** Segurança de Redes<br>
 **Autores:** Pedro Augusto Santos da Silva e Christianny Kelly Silva dos Santos<br>
@@ -6,7 +6,7 @@
 
 ---
 
-## Parte 1
+## Parte 1: Construção do Perímetro Inicial (Task 1)
 ### 1. Visão Geral do Processo
 
 Antes da apresentação dos resultados técnicos, detalha-se o procedimento adotado para possibilitar a reprodução do experimento.
